@@ -1,0 +1,1008 @@
+@charset "utf-8";
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: #FF6600;
+    border-radius: 2px;
+}
+@font-face {
+    font-family: Tajawal;
+    src: url(../fonts/Tajawal-Regular.ttf);
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+    font-family: Tajawal;
+    color: #000000;
+    background-image: url(../images/bg.png);
+    background-size: cover;
+}
+h1, h2, h3{
+    font-weight: 600;
+    line-height: 1.5;
+}
+h1{font-size: 34px;}
+h2{font-size: 28px;}
+h3{font-size: 21px;}
+p{
+    font-size: 18px;
+    color: #1B0E06;
+    transition: all .3s;
+}
+img{max-width: 100%;}
+a:focus,
+a:hover {
+    text-decoration: none;
+}
+.btn {
+    font-size: 16px;
+    color: #fff !important;
+    background-color: #FF6600;
+    border-radius: 5px;
+    font-weight: bold;
+    height: 45px;
+    line-height: 43px;
+    padding: 0 30px;
+    border: 2px solid transparent;
+    text-align: center;
+    outline: none;
+    transition: all 0.3s;
+}
+.btn:hover {
+    opacity: .7;
+}
+.btn2{
+    background-color: transparent;
+    border: 2px solid #FFFFFF;
+}
+.btn2:hover{
+    background-color: #FF6600;
+}
+.clicker {
+    display: none !important;
+}
+.overlay .closebtn {
+    display: none;
+}
+
+.header {
+    padding: 15px 0;
+}
+.navigation .logo {
+    height: 80px;
+}
+.logo2{
+    text-align: center;
+    padding: 20px 0;
+    margin-bottom: 10px;
+    display: none;
+}
+.navigation .navbar-default {
+    background-color: transparent;
+    border: none;
+    margin: 0;
+}
+.navigation .navbar-default .navbar-nav {
+    float: right;
+}
+.navigation .navbar-default .navbar-nav li {
+    margin: 0 7px;
+}
+.navigation .navbar-default .navbar-nav li:last-child {
+    margin-left: 0;
+}
+.navigation .navbar-default .nav-left {
+    float: left;
+    margin: 0;
+}
+.navigation .navbar-default .navbar-nav li a {
+    font-size: 19px;
+    line-height: 50px;
+    color: #000000;
+    padding: 0;
+    margin: 0 5px;
+    border: none;
+    transition: all 0.3s;
+}
+.navigation .navbar-default .dropdown-toggle, .contact_mobile .dropdown-toggle{
+    background-color: transparent;
+    border: none;
+    color: #A6C134;
+    margin-left: 20px;
+    font-size: 16px;
+}
+.navigation .navbar-default .dropdown-toggle span,
+.navigation .navbar-default .dropdown-toggle img,
+.contact_mobile .dropdown-toggle span,
+.contact_mobile .dropdown-toggle img{
+    margin: 0 5px;
+}
+.navigation .row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.navigation .navbar-default .navbar-nav li a:hover {
+    color: #FF6600 !important;
+}
+.navbar-default .navbar-nav > li.active > a,
+.navbar-default .navbar-nav > li.active > a:focus,
+.navbar-default .navbar-nav > li.active > a:hover {
+    background-color: transparent;
+    color: #FF6600;
+}
+.width {
+    width: 100% !important;
+}
+.opacity {
+    display: none !important;
+}
+.contact_mobile {
+        display: none;
+    }
+
+
+h1.title{
+    font-size: 38px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+h2.title{
+    font-size: 28px;
+    color: #FF6600;
+    margin-bottom: 0;
+}
+.hero{
+    position: relative;
+}
+.hero .pic {
+    width: 50%;
+    height: calc(100% + 120px);
+    position: absolute;
+    top: -120px;
+    left: 0;
+    z-index: -1;
+}
+.hero .pic img{
+    width: 100%;
+    height: 100%;
+}
+.hero .text{
+    width: 85%;
+}
+.hero hr{
+    width: 300px;
+    height: 10px;
+    background-color: #FF6600;
+    margin-top: 100px;
+    border-radius: 50px;
+    border: none;
+    float: right;
+}
+form.subscribe{
+    background-color: #fff;
+    border: 2px solid #FF6600;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 30px 0;
+}
+form.subscribe .form-group{
+    position: relative;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+form.subscribe .form-control {
+    height: 45px;
+    background-color: #F3F3F3;
+    border-radius: 10px;
+    border: none;
+    box-shadow: none;
+    margin-left: 15px;
+    padding-right: 50px;
+    color: #9F9F9F;
+    font-size: 16px;
+}
+form.subscribe i {
+    font-size: 20px;
+    height: 45px;
+    line-height: 45px;
+    color: #9F9F9F;
+    position: absolute;
+    top: 0;
+    right: 15px;
+}
+form.subscribe .btn{
+    border-radius: 10px;
+}
+.hero h5{
+    font-size: 15px;
+    line-height: 24px;
+    font-weight: bold;
+    color: #1B0E06;
+}
+.hero .flex{
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+.flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+ul.rate_stars{
+    margin: 0;
+}
+ul.rate_stars li{
+    padding: 0;
+}
+ul.rate_stars li span{
+    color: #FFCC17;
+    font-size: 13px;
+}
+ul.icons {
+    margin: 15px auto;
+    justify-content: center;
+}
+ul.icons li i {
+    display: block;
+    width: 45px;
+    height: 45px;
+    text-align: center;
+    line-height: 45px;
+    font-size: 22px;
+    background-color: #FF6600;
+    color: #fff;
+    border-radius: 50px;
+}
+ul.icons li i svg {
+    height: 22px;
+    margin: 11px 0;
+    fill: #fff;
+}
+.company_logo{
+    margin-top: 100px;
+    padding: 30px 0;
+}
+.company_logo ul{
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.company_logo ul li{
+    margin-left: 20px;
+}
+
+.about{
+    padding: 40px 0;
+    margin-top: 40px;
+}
+.about .row{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.about .btn2{
+    border-color: #1B0E06;
+    color: #1B0E06 !important;
+    margin-right: 15px;
+}
+.about .flex{
+    justify-content: normal;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+/*.about .pic{
+    position: relative;
+    height: 100%;
+}*/
+.about .pic .top{
+    width: 70%;
+}
+.about .pic .bottom {
+    width: 80%;
+    position: relative;
+    float: left;
+    margin-top: -130px;
+}
+
+.exercises{
+    padding: 40px 0;
+}
+.exercises .flex p{
+    margin-top: 45px;
+}
+.exercises .flex p,.exercises .flex div{
+    width: 43%;
+}
+.exercises .ex_block{
+    background-color: #FDFBF7;
+    border: 1px solid #FF6600;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+    transition: all .3s;
+}
+.exercises .ex_block svg{
+    max-width: 50%;
+    margin-top: 30px;
+}
+.exercises .ex_block svg path{
+    transition: all .3s;
+}
+.exercises .ex_block:hover{
+    background-color: #FF6600;
+    color: #fff ;
+}
+.exercises .ex_block:hover p{
+    color: #fff;
+}
+.exercises .ex_block:hover svg path{
+    fill: #fff;
+}
+
+.download{
+    background-image: url(../images/download_bg.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 40px 0;
+    padding-top: 60px;
+    text-align: center;
+    margin: 0 20px;
+    margin-top: 20px;
+    border-radius: 20px;
+    background-color: #5C6B1C;
+}
+.download h1{
+    font-size: 40px;
+    color: #fff;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+.download .flex {
+    margin: 0 auto;
+    margin-top: 40px;
+    width: 50%;
+    justify-content: space-between;
+}
+.download .flex a{
+    width: 30%;
+}
+
+.img_note,.img_rate{
+    height: 47px;
+    display: flex;
+    background-color: #fff;
+    border-radius: 50px;
+    flex-direction: row-reverse;
+    align-items: center;
+    border: 1px solid #A6C134;
+    position: absolute;
+    padding: 5px;
+    transform: translateY(-50%);
+}
+.img_note img{
+    height: 35px;
+    width: 35px;
+    border-radius: 50px;
+    margin-right: 10px;
+}
+
+
+.reviews{
+    margin: 60px 0;
+    position: relative;
+}
+.reviews h2{
+    margin-top: 0;
+}
+.reviews .pic{
+    position: relative;
+}
+.reviews .pic .reviews_img{
+    width: 100%;
+    height: 100%;
+    border-radius: 0 10px 10px 0;
+}
+.reviews .pic .img_rate {
+    top: auto;
+    bottom: 60px;
+    right: -20px;
+    left: auto;
+    transform: none;
+}
+.reviews .pic .img_note {
+    top: 60px;
+    left: -30px;
+    right: auto;
+    transform: none;
+}
+.reviews .slider{
+    margin: 20px auto;
+    margin-top: 70px;
+    margin-right: 60px;
+}
+.reviews .flex{
+    justify-content: normal;
+}
+.reviews .title{
+    justify-content: space-between;
+}
+.reviews .title img{
+    width: 27%;
+}
+.reviews .review_block .info{
+    margin-bottom: 20px;
+}
+.reviews .review_block .info img{
+    width: 90px;
+    height: 90px;
+    border-radius: 50px;
+    margin-left: 15px;
+}
+.reviews .review_block .info h1 {
+    font-size: 24px;
+    color: #000;
+    margin: 0;
+}
+.reviews .review_block .info h2{
+    font-size: 16px;
+    color: #707070;
+    margin: 0;
+}
+.reviews .review_block .rate h3{
+    margin: 0 ;
+    margin-right: 5px;
+}
+.owl-prev{
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    border-radius: 50px;
+    border: 1px solid #FF6600;
+    position: absolute;
+    bottom: -70px;
+    right: 80px;
+    color: #FF6600;
+    background-color: #fff;
+    transition: all .3s;
+}
+.owl-next{
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    border-radius: 50px;
+    border: 1px solid #FF6600;
+    position: absolute;
+    bottom: -70px;
+    right: 0px;
+    color: #FF6600;
+    background-color: #fff;
+    transition: all .3s;
+}
+.owl-prev:hover,.owl-next:hover{
+    background-color: #FF6600;
+    color: #fff;
+}
+
+.contact{
+    padding: 40px 0;
+}
+.contact .row{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+}
+.contact .pic {
+    height: 100%;
+    position: relative;
+    background-color: #000;
+    border-radius: 25px;
+}
+.contact .pic .text-center {
+    width: 100%;
+    position: absolute;
+    bottom: 40px;
+    left: 0;
+}
+.contact .pic .text-center h1{
+    color: #fff;
+    margin-bottom: 30px;
+}
+.contact .pic .text-center .flex {
+    width: 85%;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+.contact .pic .text-center .flex a{
+    width: 30%;
+}
+.contact .pic .text-center .flex img {
+    width: 100%;
+    border: 1px solid #fff;
+    border-radius: 6px;
+}
+.contact form{
+    border: 1px solid #FF6600;
+    background-color: #fff;
+    border-radius: 25px;
+    padding: 20px 40px;
+}
+.contact form h2{
+    margin-bottom: 30px;
+}
+.contact form .form-group{
+    margin-bottom: 30px;
+}
+.contact form .form-control {
+    width: 95%;
+    height: 50px;
+    box-shadow: none;
+    border-radius: 0;
+    border: none;
+    font-size: 18px;
+    border-bottom: 1px solid rgb(0 0 0 / 15%);
+    margin: 0 auto;
+}
+.contact form textarea.form-control{
+    width: 100%;
+    height: 150px;
+    border: 1px solid rgb(0 0 0 / 15%);
+    border-radius: 9px;
+    resize: none;
+    padding: 20px 30px;
+}
+.contact form .btn {
+    margin: 0 auto;
+    display: table;
+    border: none !important;
+    outline: none !important;
+}
+
+/* video */
+
+.vjs-has-started .vjs-tech {
+    position: absolute;
+    top: 27px !important;
+    left: 0;
+    border-radius: 25px;
+}
+.video-js .vjs-mouse-display:before, .video-js .vjs-play-progress:before, .video-js .vjs-volume-level:before, .vjs-icon-circle:before{font-size:12px !important;}
+.video-js {
+    font-size: 10px;
+    color: #81869d;
+    background: transparent;
+    width: 100%;
+    overflow: hidden;
+    top: 0;
+    height: 100%;
+    outline: none;
+    border-radius: 25px;
+}
+
+.video-js .vjs-tech:focus{outline: none !important;}
+
+/* The "Big Play Button" is the play button that shows before the video plays.
+   To center it set the align values to center and middle. The typical location
+   of the button is the center, but there is trend towards moving it to a corner
+   where it gets out of the way of valuable content in the poster image.*/
+.vjs-default-skin .vjs-big-play-button {
+  /* The font size is what makes the big play button...big. 
+     All width/height values use ems, which are a multiple of the font size.
+     If the .video-js font-size is 10px, then 3em equals 30px.*/
+  font-size: 3em;
+  /* We're using SCSS vars here because the values are used in multiple places.
+     Now that font size is set, the following em values will be a multiple of the
+     new font size. If the font-size is 3em (30px), then setting any of
+     the following values to 3em would equal 30px. 3 * font-size. */
+  /* 1.5em = 45px default */
+  line-height: 1.5em;
+  height: 1.5em;
+  width: 3em;
+  /* 0.06666em = 2px default */
+  border: 0.06666em solid #fff;
+  /* 0.3em = 9px default */
+  border-radius: 0.3em;
+  /* Align top left. 0.5em = 15px default */
+    text-align: center;
+    vertical-align: middle;
+}
+.vjs-poster {
+    background-color: #222637;
+    border-radius: 25px;
+}
+
+.video-js .vjs-big-play-button:before{content: "\f144"; font-family: Font Awesome\ 5 Free;font-size:70px;}
+.video-js .vjs-big-play-button {
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: #fff;
+    /* padding: 0; */
+    cursor: pointer;
+    opacity: 1;
+    background-color: transparent !important;
+    border: none;
+    -webkit-transition: all 0.4s;
+    -moz-transition: all 0.4s;
+    -o-transition: all 0.4s;
+    transition: all 0.4s;
+}
+
+/* The default color of control backgrounds is mostly black but with a little
+   bit of blue so it can still be seen on all-black video frames, which are common. */
+   button.vjs-play-control.vjs-control.vjs-button {
+    top: 2px;
+    margin-right: 16px;
+}
+.video-js .vjs-control-bar,
+.video-js .vjs-menu-button .vjs-menu-content {
+  
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: flex;
+    color: #81869d;
+    background:transparent !important;
+    height: 39px;
+    padding-top: 4px;
+    display: none;
+}
+
+.video-js .vjs-control-bar{border-radius: 0 0 25px 25px;}
+
+/* Slider - used for Volume bar and Progress bar */
+.video-js .vjs-slider {
+    background-color: #bfc7d3;
+    padding: 3px;
+    margin: 0;
+    margin-right: 5%;
+    border: 1px solid #73859f;
+    position: relative;
+    border-radius: 5px;
+}
+.video-js .vjs-progress-control{padding-bottom: 7px;}
+.video-js .vjs-play-progress:before {
+    position: absolute;
+    top: -4px;
+    right: -10px;
+    font-size: 1.3em;
+}
+
+.video-js .vjs-control:before {
+    font-size: 3em;
+    line-height: 24px;
+    margin:0 5px;
+}
+/* The slider bar color is used for the progress bar and the volume bar
+   (the first two can be removed after a fix that's coming) */
+.video-js .vjs-volume-level,
+.video-js .vjs-play-progress,
+.video-js .vjs-slider-bar {
+  background: #bfc7d3;
+}
+.video-js .vjs-mute-control, .video-js .vjs-volume-menu-button{display: none;}
+.video-js .vjs-time-control{display: none;}
+.video-js .vjs-fullscreen-control{display: none;}
+
+/* The main progress bar also has a bar that shows how much has been loaded. */
+.video-js .vjs-load-progress {
+  /* For IE8 we'll lighten the color */
+  background: #bfc7d3;
+  /* Otherwise we'll rely on stacked opacities */
+  background: rgba(115, 133, 159, 0.5);
+}
+
+/* The load progress bar also has internal divs that represent
+   smaller disconnected loaded time ranges */
+.video-js .vjs-load-progress div {
+  /* For IE8 we'll lighten the color */
+  background: white;
+  /* Otherwise we'll rely on stacked opacities */
+  background: rgba(115, 133, 159, 0.75);
+}
+
+/*end video*/
+
+.footer_top{
+    background-color: #F3FCF7;
+    padding: 40px 0;
+    margin-top: 20px;
+}
+.footer_top .logo{
+    margin-bottom: 20px;
+}
+.footer_top p{
+    font-size: 16px;
+}
+.footer_top ul.icons{
+    justify-content: normal;
+}
+.footer_top .icons li i{
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+}
+.footer_top ul.icons li i svg{
+    margin: 9px 0;
+}
+.footer_top h1{
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #000;
+}
+.footer_top h2{
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #FF6600;
+}
+.footer_top ul.footer_links{
+    list-style: none;
+    padding: 0;
+}
+.footer_top ul.footer_links li a{
+    font-size: 18px;
+    color: #000;
+    line-height: 30px;
+}
+.footer_top .flex {
+    justify-content: space-between;
+    margin-top: 30px;
+}
+.footer_top .flex a{
+    width: 30%;
+}
+.footer_top .flex img {
+    width: 100%;
+    border-radius: 6px;
+}
+.footer_top form.subscribe .btn {
+    font-size: 14px;
+    border-radius: 10px;
+    padding: 0 15px;
+}
+.footer_top form.subscribe i{
+    font-size: 15px;
+    right: 10px;
+}
+.footer_top form.subscribe .form-control{
+    font-size: 14px;
+    padding-right: 30px;
+}
+
+footer{
+    background-color: #F7F7FA;
+    text-align: center;
+    padding: 10px 0;
+}
+footer p{
+    font-size: 16px;
+    color: #A3A3A4;
+    margin: 0;
+}
+
+.totop {
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    background-color: #fff;
+    position: fixed;
+    bottom: 30px;
+    left: 20px;
+    box-shadow: 0 3px 6px rgb(0 0 0 / 20%);
+    color: #FF6600 !important;
+    text-align: center;
+    line-height: 60px;
+    font-size: 26px;
+    font-weight: bold;
+    z-index: 9;
+    display: none;
+}
+
+/* responsive */
+
+@media (max-width: 1200px){
+    .navigation .navbar-default .navbar-nav li a{margin: 0 2px;}
+    .hero hr{margin-top: 50px;}
+    form.subscribe{margin: 20px 0;}
+    .company_logo{margin-top: 40px;}
+    h1.title{font-size: 30px;}
+    .download{margin: 0 10px;}
+    .footer_top h1,.footer_top h2{font-size: 23px;}
+}
+
+@media (max-width: 991px) {
+    h2.title{font-size: 23px;}
+    h1.title{font-size: 26px;}
+    h1{font-size: 20px;}
+    h2{font-size: 18px;}
+    h3{font-size: 16px;}
+    p{font-size: 14px;}
+    .logo2{display: block;}
+    .clicker {
+        display: table !important;
+        cursor: pointer;
+        font-size: 18px;
+        float: left;
+        color: #fff;
+        transition: all 0.3s;
+        z-index: 9999;
+        margin: 9px 0;
+        margin-right: 20px;
+    }
+    .btn {
+    font-size: 14px;
+    border-radius: 10px;
+    height: 45px;
+    line-height: 45px;
+    padding: 0 20px;
+}
+.navigation .logo{height: 70px;}
+    .navbar-default {
+        padding-bottom: 0 !important;
+    }
+    #body-overlay {
+        height: 100%;
+        width: 100%;
+        position: fixed;
+        z-index: 999999999;
+        right: 0;
+        top: 0;
+        transition: 0.5s;
+        background-color: rgba(0, 0, 0, 0.72);
+        display: none;
+    }
+    .overlay {
+        height: 100%;
+        width: 0;
+        position: fixed;
+        z-index: 999999999999;
+        right: 0;
+        top: 0;
+        background-position: center;
+        background-color: #fff !important;
+        overflow-y: hidden;
+        transition: 0.5s;
+        padding: 0;
+        min-height: 0;
+        border-radius: 0;
+    }
+    .overlay-content {
+        position: relative;
+        top: 20px;
+        width: 100%;
+        text-align: right;
+        margin-top: 30px;
+        padding-right: 0 !important;
+        margin: 0 !important;
+    }
+    .overlay a {
+        text-decoration: none;
+        font-size: 20px;
+        display: block;
+        transition: 0.3s;
+    }
+    .navigation .navbar-default .navbar-nav li:hover a {
+        padding-right: 30px !important;
+    }
+    .navigation .navbar-default .navbar-nav li:hover:after {
+        right: -12px;
+    }
+    .navigation .navbar-default .navbar-nav li:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+    }
+    .navigation .navbar-default .navbar-nav li:after {
+        content: "";
+        height: 37px;
+        width: 20px;
+        background-color: #fff;
+        position: absolute;
+        top: 0;
+        right: -23px;
+        transition: all 0.3s;
+    }
+    .navigation .navbar-default .navbar-nav li {
+        margin: 0;
+        width: 100%;
+    }
+    .navigation .navbar-default .navbar-nav li a {
+        padding: 0 15px !important;
+        line-height: 37px !important;
+    }
+    .overlay a:focus,
+    .overlay a:hover {
+        color: #000 !important;
+        background-color: transparent;
+    }
+    .overlay .closebtn {
+        display: block;
+        padding: 0 !important;
+        position: absolute;
+        top: 0;
+        left: 10px;
+        font-size: 30px;
+        color: #000 !important;
+        z-index: 99999;
+    }
+    .overlay .closebtn:hover {
+        color: #fff !important;
+    }
+    .width {
+        width: 0 !important;
+    }
+    .navigation .navbar-default .nav-left{
+        display: none;
+    }
+    .navigation .navbar-default {
+        margin-top: 0;
+    }
+    .menu-item-has-children span {
+        color: #fff;
+        font-size: 10px;
+        line-height: 37px;
+        position: absolute;
+        top: 0;
+        left: 175px;
+        transition: all 0.3s;
+    }
+    .navigation .navbar-default .navbar-nav li.menu-item-has-children:hover span {
+        left: 160px;
+        color: #fff !important;
+    }
+    .header {
+        padding: 15px 0;
+    }
+    .contact_mobile {
+        display: block;
+        float: left;
+        margin: 0;
+    }
+    .contact_mobile .dropdown-toggle{margin-left: 0;}
+    .header .btn2{display: none;}
+
+    .download h1{font-size: 35px;}
+    .reviews .review_block .info h1{font-size: 10px;}
+    .company_logo ul li{width: 30%;margin-left: 0;}
+    .exercises .ex_block svg{max-width: 80%;height: 110px;margin-top: 0;}
+    .reviews .slider{margin-right: 0;margin: 20px 0;}
+    .reviews .pic .img_note{left: -15px;}
+    .reviews .pic .img_rate{right: -15px;}
+    .reviews .review_block .info img{width: 70px;height: 70px;}
+}
+
+@media (max-width: 768px){
+    .hero .pic{display: none;}
+    .clicker{color: #000;}
+    .hero .text{width: 100%;}
+    .reviews .pic .img_note{left: 50px;}
+    .reviews .pic .img_rate{right: 50px;}
+    .contact{margin-top: 100px;padding-top: 10px;}
+    .contact h1.title{margin-top: 0;}
+    .contact .pic{margin-top: 40px;height: 400px;}
+    .about{margin-top: 0;}
+    .about,.exercises{padding: 20px 0;}
+}
+
+@media (max-width: 640px){
+    .hero hr{width: 220px;}
+    .download h1{font-size: 26px;}
+    .download .flex{width: 100%;}
+    .exercises .flex{flex-direction: column;}
+    .exercises .flex p, .exercises .flex div{width: 100%;}
+    .exercises .flex p{margin-top: 0;}
+    form.subscribe{padding: 10px;}
+    form.subscribe .form-control{margin-left: 10px;}
+    .reviews .pic{display: none;}
+}
